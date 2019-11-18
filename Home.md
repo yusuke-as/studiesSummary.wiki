@@ -22,7 +22,7 @@ update members set depart='人事部',age=age+1 where name='田中';
 delete from members where id=3;
 ```
 ## html/css/js
-<https://github.com/yusuke-as/jsLesson/tree/master/trump>
+<https://github.com/yusuke-as/jsLesson/tree/master/trump> <br>
 <https://github.com/yusuke-as/jsLesson/tree/master/ninenine>
 
 ## cs
@@ -34,5 +34,5 @@ delete from members where id=3;
 
 ## Json
 <https://github.com/yusuke-as/HttpCon-jsonAPI-> <br>
-<https://github.com/yusuke-as/HttpCon-catch-API-in-jsp->
+<https://github.com/yusuke-as/HttpCon-catch-API-in-jsp-> <br>
 <https://github.com/yusuke-as/HttpCon-use-jsonAPI-at-unity-/blob/master/Assets/Calc.cs>

@@ -22,9 +22,11 @@ update members set depart='人事部',age=age+1 where name='田中';
 delete from members where id=3;
 ```
 ## html/css/js
-
+<https://github.com/yusuke-as/jsLesson/tree/master/trump>
+<https://github.com/yusuke-as/jsLesson/tree/master/ninenine>
 
 ## cs
+<https://github.com/yusuke-as/c-Lesson>
 
 
 ## unity

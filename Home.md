@@ -30,8 +30,8 @@ delete from members where id=3;
 
 
 ## unity
-<https://github.com/yusuke-as/spaceshooter>
-<https://github.com/yusuke-as/RayLesson/tree/master/Assets>
+Ray:<https://github.com/yusuke-as/RayLesson/tree/master/Assets> <br>
+
 
 ## Json
 <https://github.com/yusuke-as/HttpCon-jsonAPI-> <br>

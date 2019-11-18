@@ -31,6 +31,8 @@ delete from members where id=3;
 
 ## unity
 Ray:<https://github.com/yusuke-as/RayLesson/tree/master/Assets> <br>
+CandyDozer:<https://github.com/yusuke-as/unityCandyDozer/tree/master/Assets> <br>
+NejikoRun:<https://github.com/yusuke-as/unityNejikoRun/tree/master/Assets>
 
 
 ## Json

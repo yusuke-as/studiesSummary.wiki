@@ -15,7 +15,7 @@ drop database if exists app;
 create table members(
     id int primary key auto_increment,name varchar(30),depart varchar(20) default '無',age int,updated date);
 trancate table members;
-incert into members(name,age) values('test',20);
+inert into members(name,age) values('test',20);
 select name,age/*as '年'*/ from members where age>=20 or updated <='?-?' or name IN('田中') or name not like '%田%'
     order by age desc limit 3 offset 1 group by depart having avg(age)>30;
 update members set depart='人事部',age=age+1 where name='田中';
